@@ -23,16 +23,19 @@ Welcome to the **V.I.C** wiki. V.I.C is a native C++20 desktop application for c
 
 ### Screenshots
 
-| Side-by-side wipe (video) | Image comparison (3.5×) | Heatmap / Sub mode |
-|---|---|---|
-| ![Wipe](https://raw.githubusercontent.com/Crysisjim/VIC/main/assets/screenshots/video.png) | ![Zoom](https://raw.githubusercontent.com/Crysisjim/VIC/main/assets/screenshots/wipe.png) | ![Heatmap](https://raw.githubusercontent.com/Crysisjim/VIC/main/assets/screenshots/heatmap.png) |
+| Load screen | Side-by-side wipe (video) | Image comparison (3.5×) | Heatmap / Sub mode |
+|---|---|---|---|
+| ![Load](https://raw.githubusercontent.com/Crysisjim/VIC/main/assets/screenshots/Acceuil.png) | ![Wipe](https://raw.githubusercontent.com/Crysisjim/VIC/main/assets/screenshots/video.png) | ![Zoom](https://raw.githubusercontent.com/Crysisjim/VIC/main/assets/screenshots/wipe.png) | ![Heatmap](https://raw.githubusercontent.com/Crysisjim/VIC/main/assets/screenshots/heatmap.png) |
 
 ### Quick start
 
 1. Download `VIC_Portable_v2.1.zip` from [Releases](https://github.com/Crysisjim/VIC/releases)
 2. Extract anywhere
 3. Run `VIC.exe`
-4. Drag & drop two videos/images — left half = Media 1, right half = Media 2
+4. **Drag & drop** one or two videos/images directly onto the window — left half = Media 1, right half = Media 2
+   - Drop a **single file** → loads on the side you dropped it
+   - Drop **two files at once** → both load automatically
+   - Or use **File → Media 1… / Media 2…** for a file picker
 
 ---
 
@@ -55,13 +58,16 @@ Bienvenue sur le wiki de **V.I.C**. V.I.C est une application desktop native C++
 
 ### Captures d'écran
 
-| Wipe côte à côte (vidéo) | Comparaison images (zoom 3.5×) | Mode Heatmap / Sub |
-|---|---|---|
-| ![Wipe](https://raw.githubusercontent.com/Crysisjim/VIC/main/assets/screenshots/video.png) | ![Zoom](https://raw.githubusercontent.com/Crysisjim/VIC/main/assets/screenshots/wipe.png) | ![Heatmap](https://raw.githubusercontent.com/Crysisjim/VIC/main/assets/screenshots/heatmap.png) |
+| Écran d'accueil | Wipe côte à côte (vidéo) | Comparaison images (zoom 3.5×) | Mode Heatmap / Sub |
+|---|---|---|---|
+| ![Acceuil](https://raw.githubusercontent.com/Crysisjim/VIC/main/assets/screenshots/Acceuil.png) | ![Wipe](https://raw.githubusercontent.com/Crysisjim/VIC/main/assets/screenshots/video.png) | ![Zoom](https://raw.githubusercontent.com/Crysisjim/VIC/main/assets/screenshots/wipe.png) | ![Heatmap](https://raw.githubusercontent.com/Crysisjim/VIC/main/assets/screenshots/heatmap.png) |
 
 ### Démarrage rapide
 
 1. Télécharger `VIC_Portable_v2.1.zip` depuis les [Releases](https://github.com/Crysisjim/VIC/releases)
 2. Extraire n'importe où
 3. Lancer `VIC.exe`
-4. Glisser-déposer deux vidéos/images — moitié gauche = Média 1, moitié droite = Média 2
+4. **Glisser-déposer** une ou deux vidéos/images directement sur la fenêtre — moitié gauche = Média 1, moitié droite = Média 2
+   - Un **seul fichier** → chargé du côté où vous l'avez déposé
+   - **Deux fichiers simultanément** → chargés automatiquement
+   - Ou utiliser **Fichier → Média 1… / Média 2…** pour un sélecteur de fichier
