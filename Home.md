@@ -23,9 +23,9 @@ Welcome to the **V.I.C** wiki. V.I.C is a native C++20 desktop application for c
 
 ### Screenshots
 
-| Side-by-side wipe | Heatmap mode | About dialog |
+| Side-by-side wipe (video) | Image comparison (3.5×) | Heatmap / Sub mode |
 |---|---|---|
-| ![Wipe](https://raw.githubusercontent.com/Crysisjim/VIC/main/assets/screenshots/vic_main_wipe.png) | ![Heatmap](https://raw.githubusercontent.com/Crysisjim/VIC/main/assets/screenshots/vic_heatmap_mode.png) | ![About](https://raw.githubusercontent.com/Crysisjim/VIC/main/assets/screenshots/vic_about_dialog.png) |
+| ![Wipe](https://raw.githubusercontent.com/Crysisjim/VIC/main/assets/screenshots/video.png) | ![Zoom](https://raw.githubusercontent.com/Crysisjim/VIC/main/assets/screenshots/wipe.png) | ![Heatmap](https://raw.githubusercontent.com/Crysisjim/VIC/main/assets/screenshots/heatmap.png) |
 
 ### Quick start
 
@@ -55,9 +55,9 @@ Bienvenue sur le wiki de **V.I.C**. V.I.C est une application desktop native C++
 
 ### Captures d'écran
 
-| Mode Wipe | Mode Heatmap | Blink mode |
+| Wipe côte à côte (vidéo) | Comparaison images (zoom 3.5×) | Mode Heatmap / Sub |
 |---|---|---|
-| ![Wipe](https://raw.githubusercontent.com/Crysisjim/VIC/main/assets/screenshots/vic_main_wipe.png) | ![Heatmap](https://raw.githubusercontent.com/Crysisjim/VIC/main/assets/screenshots/vic_heatmap_mode.png) | ![Blink](https://raw.githubusercontent.com/Crysisjim/VIC/main/assets/screenshots/vic_blink_mode.png) |
+| ![Wipe](https://raw.githubusercontent.com/Crysisjim/VIC/main/assets/screenshots/video.png) | ![Zoom](https://raw.githubusercontent.com/Crysisjim/VIC/main/assets/screenshots/wipe.png) | ![Heatmap](https://raw.githubusercontent.com/Crysisjim/VIC/main/assets/screenshots/heatmap.png) |
 
 ### Démarrage rapide
 
