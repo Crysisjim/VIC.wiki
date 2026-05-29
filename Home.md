@@ -21,6 +21,12 @@ Welcome to the **V.I.C** wiki. V.I.C is a native C++20 desktop application for c
 | [Keyboard Shortcuts](Keyboard-Shortcuts) | All 19 shortcuts and how to rebind them |
 | [FAQ](FAQ) | Troubleshooting, common questions |
 
+### Screenshots
+
+| Side-by-side wipe | Heatmap mode | About dialog |
+|---|---|---|
+| ![Wipe](https://raw.githubusercontent.com/Crysisjim/VIC/main/assets/screenshots/vic_main_wipe.png) | ![Heatmap](https://raw.githubusercontent.com/Crysisjim/VIC/main/assets/screenshots/vic_heatmap_mode.png) | ![About](https://raw.githubusercontent.com/Crysisjim/VIC/main/assets/screenshots/vic_about_dialog.png) |
+
 ### Quick start
 
 1. Download `VIC_Portable_v2.1.zip` from [Releases](https://github.com/Crysisjim/VIC/releases)
@@ -46,6 +52,12 @@ Bienvenue sur le wiki de **V.I.C**. V.I.C est une application desktop native C++
 | [Modes de vue](View-Modes) | Wipe, Overlay, Blink, Click, Heatmap |
 | [Raccourcis clavier](Keyboard-Shortcuts) | 19 raccourcis et comment les reconfigurer |
 | [FAQ](FAQ) | Dépannage, questions fréquentes |
+
+### Captures d'écran
+
+| Mode Wipe | Mode Heatmap | Blink mode |
+|---|---|---|
+| ![Wipe](https://raw.githubusercontent.com/Crysisjim/VIC/main/assets/screenshots/vic_main_wipe.png) | ![Heatmap](https://raw.githubusercontent.com/Crysisjim/VIC/main/assets/screenshots/vic_heatmap_mode.png) | ![Blink](https://raw.githubusercontent.com/Crysisjim/VIC/main/assets/screenshots/vic_blink_mode.png) |
 
 ### Démarrage rapide
 
